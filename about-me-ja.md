@@ -15,6 +15,7 @@ guid: 'https://www.kenichikurihara.com/?page_id=367'
 <li>kenichi.kurihara@gmail.com</li>
 <li><a href="https://twitter.com/kenichikurihara">Twitter</a></li>
 <li><a href="https://www.linkedin.com/in/kenichi-kurihara-14361a12/">Linkedin</a></li>
+<li><a href="https://github.com/kenichikurihara">GitHub</a></li>
 <li><a href="https://docs.google.com/document/u/1/d/e/2PACX-1vSUmg3dw-h2cd5oQvna3JRh4ZU-2E647EWv5mHwKWCowi1I6roGrcl7VScHeO2mwGTldqmxvaqM6Nt8/pub">履歴</a></li>
 <li><a href="https://docs.google.com/spreadsheets/u/1/d/e/2PACX-1vQr8O01B0E7ha1s85D9zryhGEFiM5-tE-S3b_YhYefwLtJfgIqTAZPf3YwVAig7GsckrWAh0fvJkPPp/pubhtml?gid=0&single=true">学術論文</a> (個人で管理)
 <ul>
